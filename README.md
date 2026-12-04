@@ -33,7 +33,7 @@ This project demonstrates the development of a modern student registration form 
 student-registration-form/
 │
 ├── regform.html
-├── screenshot.png
+├── regform.png
 └── README.md
 ```
 
